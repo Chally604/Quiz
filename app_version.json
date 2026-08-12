@@ -1,0 +1,17 @@
+{
+  "appVersion": "4.2.2",
+  "bankVersion": "1.0.1",
+  "lastUpdated": "2026-06-08",
+  "questionBankUrl": "https://raw.githubusercontent.com/tnowara/cl604-trainer/main/question_bank.json",
+  "questionCount": 1140,
+  "topicCount": 19,
+  "changes": [
+    "Fragen korrigiert"
+  ],
+  "appChanges": [
+    "Suchfunktion erweitert: vollständige Frage wird angezeigt",
+    "Antwortoptionen werden in der Suche angezeigt",
+    "Richtige Antwort wird grün markiert",
+    "Erklärung wird in der Suche angezeigt"
+  ]
+}
